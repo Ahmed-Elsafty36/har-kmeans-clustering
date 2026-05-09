@@ -38,15 +38,6 @@ Tested 4 clustering methods and compared silhouette scores:
 - ✅ GMM outperforms K-Means, suggesting human activities exist on spectrums, not strict categories
 - ✅ 5% of outliers are legitimate (individual variation, activity transitions), not just noise
 
-## Project Structure
-```
-har-kmeans-clustering/
-├── har_clustering_milestone3.ipynb    # Complete analysis notebook
-├── human_activity_master.csv           # Dataset (7,352 × 561)
-├── Project 3.pdf                       # Original requirements
-└── README.md                           # This file
-```
-
 ## How to Run
 1. Install dependencies: `pip install pandas scikit-learn numpy matplotlib seaborn`
 2. Open `har_clustering_milestone3.ipynb` in Jupyter
